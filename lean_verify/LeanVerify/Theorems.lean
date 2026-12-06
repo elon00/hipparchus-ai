@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms hipparchus_ai_curve_price_nonzero
+#print axioms hipparchus_ai_unauthorized_disburse_rejected
+#print axioms hipparchus_ai_over_reserve_disburse_rejected
+#print axioms hipparchus_ai_disburse_conserves_reserve
+end LeanVerify
